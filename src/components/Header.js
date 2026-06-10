@@ -64,38 +64,6 @@ const Header = ({ inputRef, handleFolderSelect, handleSaveJson, handleSaveTtl })
 
             {/* Outils */}
             <div style={{ display: 'flex', alignItems: 'center', gap: '4px' }}>
-                {!presentationMode && (
-                    <button
-                        onClick={() => inputRef.current.click()}
-                        style={{
-                            fontFamily: 'Montserrat, sans-serif',
-                            padding: '6px 14px',
-                            background: 'rgba(255,255,255,0.15)',
-                            border: '1px solid rgba(255,255,255,0.6)',
-                            color: 'white',
-                            fontSize: '13px',
-                            fontWeight: 600,
-                            borderRadius: '8px',
-                            cursor: 'pointer',
-                            marginRight: '8px',
-                            transition: 'background 0.15s',
-                        }}
-                        onMouseEnter={e => e.currentTarget.style.background = 'rgba(255,255,255,0.28)'}
-                        onMouseLeave={e => e.currentTarget.style.background = 'rgba(255,255,255,0.15)'}
-                    >
-                        Select a folder
-                    </button>
-                )}
-                <input
-                    type="file"
-                    ref={inputRef}
-                    onChange={handleFolderSelect}
-                    webkitdirectory="true"
-                    directory="true"
-                    multiple
-                    className="hidden"
-                />
-
                 <NavBtn onClick={() => setShowPages(!showPages)} active={showPages} title="Pages">
                     <img src="/icon/book-svgrepo-com.svg" alt="Pages" style={{ width: 20, height: 20, filter: iconDark }} />
                 </NavBtn>
@@ -111,14 +79,9 @@ const Header = ({ inputRef, handleFolderSelect, handleSaveJson, handleSaveTtl })
                 <NavBtn onClick={handleSaveJson} active={false} title="Download JSON">
                     <img src="/icon/save-svgrepo-com.svg" alt="Download JSON" style={{ width: 20, height: 20, filter: iconDark }} />
                 </NavBtn>
-                {!presentationMode && (
-                    <NavBtn onClick={handleSaveTtl} active={false} title="Save Turtle (.ttl)">
-                        <span style={{ fontSize: '10px', fontWeight: 700, fontFamily: 'monospace', color: '#1a1a2e', letterSpacing: '-0.05em', lineHeight: 1 }}>TTL</span>
-                    </NavBtn>
-                )}
 
                 <NavBtn onClick={() => setShowOntology(!showOntology)} active={showOntology} title="SequArtOnto – Ontology helper">
-                    <img src="/icon/help-svgrepo-com.svg" alt="Ontology" style={{ width: 20, height: 20, filter: iconDark }} />
+                    <img src="/icon/info-svgrepo-com.svg" alt="Ontology" style={{ width: 20, height: 20, filter: iconDark }} />
                 </NavBtn>
             </div>
         </nav>

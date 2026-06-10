@@ -25,11 +25,10 @@ The dataset loaded by default is the semantic graph of the **WIPO Patent Comics*
 
 ## ✨ Features
 
-- 🔵 **Graph view** — force-directed visualization of the ontology graph, with zoom/pan, node tooltips (with image crop), click to inspect, right-click context menu
-- 🧭 **Navigation mode** — step through panels in reading order (hasNextPanel edges)
+- ⛵ **Navigation mode** — step through panels in reading order (hasNextPanel edges)
 - 🎛️ **Filter panel** — toggle node and edge types by visibility
-- 🖼️ **Pages viewer** — gallery of book pages with fullscreen mode
-- 📘 **Ontology helper** — embedded 9thArtOnto documentation
+- 📘 **Pages viewer** — gallery of book pages with fullscreen mode
+- ℹ️ **Ontology helper** — embedded 9thArtOnto documentation
 - 💾 **Export** — download graph as JSON
 
 ## 🚀 Getting started

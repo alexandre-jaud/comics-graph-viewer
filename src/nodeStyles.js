@@ -19,7 +19,7 @@ export const NODE_STYLES = {
     onomatopoeia:     { shape: 'circle',  color: '#296a2b', stroke: '#000000', d3Size: 20 },
     extra:            { shape: 'circle',  color: '#6adcea', stroke: '#000000', d3Size: 20 },
     textline:         { shape: 'circle',  color: '#808080', stroke: '#000000', d3Size: 20 },
-    textspan:         { shape: 'circle',  color: '#D3D3D3', stroke: '#A0A0A0', d3Size: 18 },
+    textspan:         { shape: 'circle',  color: '#D3D3D3', stroke: '#000000', d3Size: 18 },
 
     // ── Queue de bulle ───────────────────────────────────────────────────────
     tail:             { shape: 'tail',    color: '#4682B4', stroke: '#000000', d3Points: '0,18 -15,-12 15,-12' },
@@ -38,8 +38,8 @@ export const NODE_STYLES = {
     scene:            { shape: 'diamond', color: '#9B30FF', stroke: '#000000', d3Size: 28 },
     eventSegment:     { shape: 'diamond', color: '#F1C40F', stroke: '#000000', d3Size: 33 },
     event:            { shape: 'diamond', color: '#6A0DAD', stroke: '#000000', d3Size: 33 },
-    arc:              { shape: 'diamond', color: '#3D006E', stroke: '#C76BFF', d3Size: 38 },
-    story:            { shape: 'diamond', color: '#1A0040', stroke: '#9B30FF', d3Size: 44 },
+    arc:              { shape: 'diamond', color: '#3D006E', stroke: '#000000', d3Size: 38 },
+    story:            { shape: 'diamond', color: '#1A0040', stroke: '#000000', d3Size: 44 },
     macroEvent:       { shape: 'diamond', color: '#9B59B6', stroke: '#000000', d3Size: 33 },
 
     // ── Relations & temps ────────────────────────────────────────────────────
